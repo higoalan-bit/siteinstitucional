@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal TI - IF Sertão PE (Salgueiro)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+               <img src="imagens/Marca_CS.png" alt="Logo IF Sertão PE Campus Salgueiro" class="footer-logo-img">
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                &#9776;
+            </button>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#professores">Professores</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#noticias">Notícias</a></li>
+                    <li><a href="#semestres">Semestres</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><button id="dark-mode-toggle" class="btn-dark-mode">🌙 Modo Escuro</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section container">
+            <div class="hero-content">
+                <h1>Área de Tecnologia da Informação</h1>
+                <p>Formando profissionais capacitados para o mercado tecnológico nacional e regional diretamente do coração do Sertão pernambucano.</p>
+                <a href="#contato" class="btn-hero">Fale Conosco</a>
+            </div>
+            
+            <div class="about-courses">
+                <h2>Nossos Cursos</h2>
+                <div class="courses-grid">
+                    <div class="course-card-main">
+                        <h3>Técnico em Informática</h3>
+                        <p>Desenvolve habilidades em montagem, manutenção, redes de computadores e lógica de programação básica para o mercado técnico profissionalizante.</p>
+                    </div>
+                    <div class="course-card-main">
+                        <h3>Tecnologia em Sistemas para Internet</h3>
+                        <p>Curso superior voltado ao desenvolvimento web completo, segurança da informação, arquitetura de sistemas e empreendedorismo digital.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="professores" class="bg-alt">
+            <div class="container">
+                <h2 class="section-title">Corpo Docente</h2>
+                <div class="grid-cards" id="professores-container">
+                    <div class="card">
+                        <h3>Prof. Dr. Alan Turing</h3>
+                        <p><strong>Formação:</strong> Doutor em Computação</p>
+                        <p><strong>Disciplinas:</strong> Algoritmos, IA</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                    <div class="card">
+                        <h3>Profa. Msc. Ada Lovelace</h3>
+                        <p><strong>Formação:</strong> Mestre em Engenharia de Software</p>
+                        <p><strong>Disciplinas:</strong> Arquitetura de Sistemas, POO</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                    <div class="card">
+                        <h3>Prof. Dr. Grace Hopper</h3>
+                        <p><strong>Formação:</strong> Doutora em Redes de Computadores</p>
+                        <p><strong>Disciplinas:</strong> Compiladores, Sistemas Operacionais</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                    <div class="card">
+                        <h3>Prof. Esp. Linus Torvalds</h3>
+                        <p><strong>Formação:</strong> Especialista em Sistemas Embarcados</p>
+                        <p><strong>Disciplinas:</strong> Linux, Infraestrutura de TI</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                    <div class="card">
+                        <h3>Profa. Msc. Margaret Hamilton</h3>
+                        <p><strong>Formação:</strong> Mestre em Matemática Computacional</p>
+                        <p><strong>Disciplinas:</strong> Engenharia de Requisitos, Testes</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                    <div class="card">
+                        <h3>Prof. Dr. Dennis Ritchie</h3>
+                        <p><strong>Formação:</strong> Doutor em Ciência da Computação</p>
+                        <p><strong>Disciplinas:</strong> Estrutura de Dados, Linguagem C</p>
+                        <a href="http://lattes.cnpq.br/" target="_blank" class="btn-lattes">Currículo Lattes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <div class="container">
+                <h2 class="section-title">Projetos e Extensão</h2>
+                <div class="grid-cards">
+                    <div class="card proj-card">
+                        <h3>OBI</h3>
+                        <p>Treinamento intensivo focado na Olimpíada Brasileira de Informática, desenvolvendo raciocínio lógico e algorítmico de alto nível.</p>
+                    </div>
+                    <div class="card proj-card">
+                        <h3>Robótica</h3>
+                        <p>Desenvolvimento de soluções com Arduino e automação de processos, integrando software e hardware de forma prática.</p>
+                    </div>
+                    <div class="card proj-card">
+                        <h3>Fábrica de Software</h3>
+                        <p>Iniciativa que simula o ecossistema corporativo criando sistemas reais para demandas internas e de parceiros locais.</p>
+                    </div>
+                    <div class="card proj-card">
+                        <h3>Pesquisa em IA</h3>
+                        <p>Grupo focado no estudo de redes neurais, processamento de linguagem natural e análise inteligente de dados locais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="noticias" class="bg-alt">
+            <div class="container">
+                <h2 class="section-title">Painel de Notícias</h2>
+                <div class="news-layout">
+                    <form id="form-noticias" class="custom-form">
+                        <h3>Cadastrar Nova Notícia</h3>
+                        <div class="form-group">
+                            <label for="news-title">Título:</label>
+                            <input type="text" id="news-title" required placeholder="Digite o título da notícia">
+                        </div>
+                        <div class="form-group">
+                            <label for="news-summary">Resumo:</label>
+                            <textarea id="news-summary" required placeholder="Digite um breve resumo" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Adicionar Notícia</button>
+                    </form>
+
+                    <div class="news-feed">
+                        <h3>Últimas Atualizações</h3>
+                        <div id="lista-noticias">
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="semestres">
+            <div class="container">
+                <h2 class="section-title">Semestres e Turmas Ativas</h2>
+                <div class="table-responsive">
+                    <table class="html-table">
+                        <thead>
+                            <tr>
+                                <th>Curso</th>
+                                <th>Turmas / Períodos em Funcionamento</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Técnico em Informática</strong></td>
+                                <td>1º, 2º e 3º ano</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sistemas para Internet</strong></td>
+                                <td>1º ao 6º período</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="bg-alt">
+            <div class="container">
+                <h2 class="section-title">Contato</h2>
+                <form id="form-contato" class="custom-form center-form">
+                    <div id="contato-msg-status"></div>
+                    <div class="form-group">
+                        <label for="contato-nome">Nome:</label>
+                        <input type="text" id="contato-nome" placeholder="Seu nome completo">
+                    </div>
+                    <div class="form-group">
+                        <label for="contato-email">E-mail:</label>
+                        <input type="email" id="contato-email" placeholder="seuemail@provedor.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="contato-assunto">Assunto:</label>
+                        <input type="text" id="contato-assunto" placeholder="Motivo do contato">
+                    </div>
+                    <div class="form-group">
+                        <label for="contato-mensagem">Mensagem:</label>
+                        <textarea id="contato-mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <img src="imagens/Marca_CS.img" alt="IF Sertão Rodapé" class="footer-logo-img">
+                <p>BR-232, Km 504 - Zona Rural, Salgueiro - PE</p>
+                <p>Telefone: (87) 3871-XXXX</p>
+            </div>
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="#">Instagram</a> | 
+                    <a href="#">YouTube</a> | 
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IF Sertão PE Campus Salgueiro. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/noticias.js"></script>
+    <script src="js/contato.js"></script>
+</body>
+</html>
